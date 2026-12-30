@@ -14,7 +14,7 @@ Software developer based in Lima, Peru. I build independent software and provide
 
 ## Technical demonstrations
 
-These are independent controlled projects with synthetic data, not client engagements.
+These are independent controlled projects with synthetic data.
 
 | Repository | Demonstration |
 | --- | --- |
